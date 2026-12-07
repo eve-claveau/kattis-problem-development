@@ -1,0 +1,28 @@
+sample/sample_1.in: Sample from the problem statement (N=7, R=2).
+sample/sample_2.in: Edge case: greedy trap, the best pair is in the middle but R=2 needs the outer pairs.
+sample/sample_3.in: Edge case: smallest valid input (N=2, R=1).
+secret/secret_1.in: Edge case: odd N with maximum R, one segment must stay unused.
+secret/secret_2.in: Large input / TLE: N=5000, R=1250, random difficulties, the most DP work.
+secret/secret_3.in: Edge case / overflow: N=5000, R=2500, all difficulties 10000, answer is 500000000000.
+secret/secret_4.in: Edge case: all difficulties are 0, answer is 0.
+secret/secret_5.in: Complicated case: N=5000, R=1250, values alternate between 10000 and 0.
+secret/secret_6.in: Normal random case (small): N=9, R=4.
+secret/secret_7.in: Normal random case (medium): N=150, R=59.
+secret/secret_8.in: Normal random case (large): N=4004, R=909.
+secret/secret_9.in: Normal random case (small): N=5, R=2.
+secret/secret_10.in: Normal random case (medium): N=67, R=9.
+secret/secret_11.in: Normal random case (large): N=3919, R=1094.
+secret/secret_12.in: Normal random case (small): N=8, R=3.
+secret/secret_13.in: Normal random case (medium): N=263, R=81.
+secret/secret_14.in: Normal random case (large): N=3460, R=815.
+secret/secret_15.in: Normal random case (small): N=4, R=2.
+secret/secret_16.in: Normal random case (medium): N=206, R=31.
+secret/secret_17.in: Normal random case (large): N=1525, R=18.
+secret/secret_18.in: Normal random case (small): N=10, R=3.
+secret/secret_19.in: Normal random case (medium): N=359, R=145.
+secret/secret_20.in: Normal random case (large): N=4347, R=1556.
+secret/secret_21.in: Normal random case (small): N=2, R=1.
+secret/secret_22.in: Normal random case (medium): N=243, R=109.
+secret/secret_23.in: Normal random case (large): N=2737, R=830.
+secret/secret_24.in: Normal random case (small): N=9, R=3.
+secret/secret_25.in: Normal random case (medium): N=341, R=53.

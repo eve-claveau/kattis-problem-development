@@ -26,7 +26,7 @@ def max_training_intensity(n: int, r: int, segments: list[int]) -> int:
     for k in range(2, r + 1):
         # curr_k[i] = best total intensity with exactly k runs among pairs 0...i
         curr_k = [neg_inf] * m # everything starts as impossible and gets filled in
-        
+          
         # k runs need at least 2*(k-1)+1 pairs, since chosen pairs can't share a segment
         # start_idx is the first index where k runs can fit (earlier states stay -inf)
         start_idx = 2 * (k - 1)
